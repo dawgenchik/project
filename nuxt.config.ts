@@ -1,5 +1,23 @@
+import svgLoader from "vite-svg-loader";
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
-  compatibilityDate: '2025-07-15',
-  devtools: { enabled: true }
-})
+  compatibilityDate: "2025-07-15",
+  css: ["@/styles/styles.less"],
+  devtools: { enabled: true },
+  modules: ["@pinia/nuxt"],
+  
+
+  vite: {
+    plugins: [svgLoader()],
+    css: {
+      preprocessorOptions: {
+        less: {
+          additionalData: `
+            @import "@/styles/variables.less";
+            @import "@/styles/mixins.less";
+          `,
+        },
+      },
+    },
+  },
+});
