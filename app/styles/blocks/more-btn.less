@@ -1,0 +1,30 @@
+.more-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin: 60px auto 0;
+    padding: 0;
+    border: none;
+    background-color: transparent;
+    color: @black;
+    font-family: @font1;
+    font-size: 14px;
+    line-height: 1.2;
+    cursor: pointer;
+    transition: color 0.2s;
+    &__arrow {
+        color: @black;
+        transition: color 0.2s;
+        path,
+        circle {
+        stroke: currentColor;
+        }
+    }
+    &:hover {
+        color: @red_dark;
+        .more-btn__arrow {
+        color: @red_dark;
+        }
+    }
+}

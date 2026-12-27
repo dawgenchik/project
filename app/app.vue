@@ -85,7 +85,7 @@
       padding-top: 111px;
     }
 
-   &__main {
+  &__main {
       flex: 1 0 auto;
       display: flex;
       flex-direction: column;

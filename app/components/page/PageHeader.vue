@@ -4,30 +4,22 @@
         <div class="page-header__container">
             <NuxtLink to="/" class="page-header__logo">
                     <SvgIcon
-                      class="page-header__logo-icon"
-                      name="logo"
-                      width="202"
-                      height="147"
-                    />
-              </NuxtLink>
-            <a href="#" class="page-header__logo">
-                <SvgIcon
                     class="page-header__logo-icon"
                     name="logo"
                     width="202"
                     height="147"
-                />
-            </a>
-           
-              <nav
+                    />
+            </NuxtLink>
+
+            <nav
                 class="page-header__nav"
                 :class="{ 'page-header__nav--active': navActive }"
-              >
+            >
                 <NuxtLink to="/events" class="page-header__nav-link">Мероприятия</NuxtLink>
                 <a href="#" class="page-header__nav-link">Блог</a>
                 <a href="#" class="page-header__nav-link">О нас</a>
                 <a href="#" class="page-header__nav-link">Контакты</a>
-              </nav>
+            </nav>
 
             <div class="page-header__right-block">
                 <a href="#" class="page-header__user-btn"> Войти </a>

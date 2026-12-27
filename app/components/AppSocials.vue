@@ -8,9 +8,6 @@
             height="58"
         />
         </a>
-        <a href="#" class="app-socials__link">
-        <SvgIcon class="app-socials__icon" name="soc_vk" width="58" height="58" />
-        </a>
     </div>
     </template>
 
