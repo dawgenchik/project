@@ -2,7 +2,7 @@
   {
     "slug": "nirvana",
     "img": "/images/events/Nirvana.jpg",
-    "img_webp": "/images/events/Nirvana.webp",
+    "img_webp": "/images/events/nirvana.webp",
     "alt": "Nirvana",
     "title": "Собираемся и слушаем альбом Nirvana",
     "description": "Это третий альбом группы, выпущенный после смерти Курта Кобейна и первый, содержащий студийный материал.",
@@ -11,7 +11,7 @@
   {
     "slug": "stuff",
     "img": "/images/events/Stuff.jpg",
-    "img_webp": "/images/events/Stuff.webp",
+    "img_webp": "/images/events/stuff.webp",
     "alt": "HowStuffWorks",
     "title": "Есть тема, нужно обсудить с HowStuffWorks",
     "description": "Один из самых популярных подкастов в мире. В нём авторы объясняют, как устроены разные вещи.",
@@ -19,7 +19,7 @@
   },
   {
     "slug": "sade",
-    "img": "/images/events/sade.jpg",
+    "img": "/images/events/Sade.jpg",
     "img_webp": "/images/events/sade.webp",
     "alt": "Sade",
     "title": "Вечер | The Best of Sade",
@@ -28,7 +28,7 @@
   },
   {
     "slug": "malevich",
-    "img": "/images/events/malevich.jpg",
+    "img": "/images/events/Malevich.jpg",
     "img_webp": "/images/events/malevich.webp",
     "alt": "Malevich",
     "title": "Выставка Малевича в Томске",
@@ -37,8 +37,8 @@
   },
   {
     "slug": "tatler",
-    "img": "/images/events/tatler.jpg",
-    "img_webp": "/images/events/tatler.webp",
+    "img": "/images/events/Tatler.jpg",
+    "img_webp": "/images/events/Tatler.webp",
     "alt": "Tatler",
     "title": "Мастер-класс по студийной съемке от Tatler",
     "description": "Фотографы издания расскажут, как им удается создавать потрясающие кадры и что может испортить весь процесс.",
