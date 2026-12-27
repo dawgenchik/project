@@ -8,9 +8,10 @@
         class="app-listing__card"
       />
     </AppListing>
+
+    <AppOffers />
   </div>
 </template>
-
 
 <script setup>
   const url = useBaseUrl();
