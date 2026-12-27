@@ -6,6 +6,20 @@ export default defineNuxtConfig({
   devtools: { enabled: true },
   modules: ["@pinia/nuxt"],
   
+    nitro: {
+    prerender: {
+      crawlLinks: true,
+      routes: [
+        "/events",
+        "/events/nirvana",
+        "/events/stuff",
+        "/events/sade",
+        "/events/malevich",
+        "/events/tatler",
+        "/events/hatters",
+      ],
+    },
+  },
 
   vite: {
     plugins: [svgLoader()],

@@ -15,7 +15,7 @@
         <source type="image/webp" :srcset="url(data.img_webp)" />
         <img :src="url(data.img)" :alt="data.alt" class="event__image" />
         </picture>
-        
+
         <div class="event__info">
           <span v-if="datetime" class="event__time" data-caption="начало">
             {{ datetime.time }}
@@ -36,7 +36,11 @@
   const slug = computed(() => useRoute().params.event);
   const URL = computed(() => url(`/json/events/${slug.value}.json`));
 
-  const { data } = await useFetch(URL);
+  const { data, refresh } = await useFetch(URL);
+
+  onMounted(() => {
+    if (!data.value) refresh();
+  });
 
   const datetime = computed(() => {
     try {

@@ -9,6 +9,7 @@
 </template>
 
 <script setup>
+  const url = useBaseUrl();
   const store = useStore();
   useHead({
     htmlAttrs: {
@@ -55,18 +56,18 @@
       {
         rel: "shortcut icon",
         type: "image/vnd.microsoft.icon",
-        href: "/favicons/favicon.ico?v=1",
+        href: url("/favicons/favicon.ico?v=1"),
       },
       {
         rel: "icon",
         type: "image/png",
-        href: "/favicons/favicon-32x32.png",
+        href: url("/favicons/favicon-32x32.png"),
         sizes: "32x32",
       },
       {
         rel: "icon",
         type: "image/png",
-        href: "/favicons/favicon-16x16.png",
+        href: url("/favicons/favicon-16x16.png"),
         sizes: "16x16",
       },
     ],

@@ -13,13 +13,19 @@
 
 
 <script setup>
-  const list = ref([]);
   const url = useBaseUrl();
 
-  const { data } = await useAsyncData("events", () => {
-    return $fetch(url("/json/events.json"));
+  const { data, refresh } = await useAsyncData(
+    "events",
+    () => $fetch(url("/json/events.json")),
+    { default: () => [] },
+  );
+
+  const list = computed(() => data.value || []);
+
+  onMounted(() => {
+    if (!list.value.length) refresh();
   });
-  if (data?.value) list.value = data.value;
 </script>
 
 <style lang="less">
