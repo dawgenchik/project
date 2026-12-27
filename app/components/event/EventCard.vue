@@ -2,11 +2,9 @@
   <article class="event-card">
     <NuxtLink :to="`/events/${data.slug}`" class="event-card__link">
       <picture class="event-card__picture">
-        <source type="images/webp" :srcset="data.img_webp" />
-
-        <img :src="data.img" :alt="data.alt" class="event-card__img" />
+      <source type="image/webp" :srcset="url(data.img_webp)" />
+      <img :src="url(data.img)" :alt="data.alt" class="event-card__img" />
       </picture>
-
       <h4 class="event-card__title">{{ data.title }}</h4>
 
       <p class="event-card__description">{{ data.description }}</p>

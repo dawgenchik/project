@@ -14,9 +14,10 @@
 
 <script setup>
   const list = ref([]);
-  const URL = `${useRequestURL().origin}/json/events.json`;
-  const { data } = await useAsyncData(`events`, () => {
-    return $fetch(URL);
+  const url = useBaseUrl();
+
+  const { data } = await useAsyncData("events", () => {
+    return $fetch(url("/json/events.json"));
   });
   if (data?.value) list.value = data.value;
 </script>

@@ -12,11 +12,10 @@
         </div>
 
         <picture class="event__picture">
-          <source type="image/webp" :srcset="data.img_webp" />
-
-          <img :src="data.img" :alt="data.alt" class="event__image" />
+        <source type="image/webp" :srcset="url(data.img_webp)" />
+        <img :src="url(data.img)" :alt="data.alt" class="event__image" />
         </picture>
-
+        
         <div class="event__info">
           <span v-if="datetime" class="event__time" data-caption="начало">
             {{ datetime.time }}
@@ -33,10 +32,9 @@
 </template>
 
 <script setup>
+  const url = useBaseUrl();
   const slug = computed(() => useRoute().params.event);
-  const URL = computed(
-    () => `${useRequestURL().origin}/json/events/${slug.value}.json`,
-  );
+  const URL = computed(() => url(`/json/events/${slug.value}.json`));
 
   const { data } = await useFetch(URL);
 
