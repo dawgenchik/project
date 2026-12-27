@@ -24,6 +24,8 @@
     },
   });
 
+  const url = useBaseUrl();
+
   const date = computed(() => {
     try {
       const date = new Date(props.data.date);
