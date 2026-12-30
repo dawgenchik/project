@@ -27,6 +27,7 @@
 
     <div class="event__container">
       <div class="content event__content" v-html="data.content"></div>
+          <EventReserve />
     </div>
   </article>
 </template>

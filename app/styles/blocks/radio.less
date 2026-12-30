@@ -1,0 +1,63 @@
+.radio {
+    box-sizing: border-box;
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 23px;
+    margin-bottom: 15px;
+    padding-left: 23px;
+    color: @black;
+    cursor: pointer;
+    &:last-child {
+        margin-bottom: 0;
+    }
+
+    &__input {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        margin: -1px;
+        padding: 0;
+        border: 0;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+        clip-path: inset(50%);
+        white-space: nowrap;
+
+        &:checked~.radio__mark {
+            background-color: @black;
+        }
+
+        &:focus-visible~.radio__mark {
+            outline: 2px solid @red;
+            outline-offset: 2px;
+        }
+    }
+
+    &__mark {
+        box-sizing: border-box;
+        display: block;
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 23px;
+        height: 23px;
+        border: 2px solid @black;
+        border-radius: 50%;
+        padding: 3px;
+        background-clip: content-box;
+        background-color: transparent;
+        transition: background-color 0.2s;
+    }
+
+    &__caption {
+        margin-left: 20px;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 22px;
+        @media @bw400 {
+            font-size: 14px;
+            
+        }
+    }
+}

@@ -1,0 +1,79 @@
+[
+    {
+        "id": 1,
+        "type": "red",
+        "price": 1400,
+        "seats": 5,
+        "booked": false
+    },
+    {
+        "id": 2,
+        "type": "black",
+        "price": 1250,
+        "seats": 7,
+        "booked": false
+    },
+    {
+        "id": 3,
+        "type": "black",
+        "price": 1250,
+        "seats": 7,
+        "booked": false
+    },
+    {
+        "id": 4,
+        "type": "red",
+        "price": 1400,
+        "seats": 5,
+        "booked": false
+    },
+    {
+        "id": 5,
+        "type": "black",
+        "price": 1250,
+        "seats": 7,
+        "booked": true
+    },
+    {
+        "id": 6,
+        "type": "black",
+        "price": 1250,
+        "seats": 7,
+        "booked": false
+    },
+    {
+        "id": 7,
+        "type": "red",
+        "price": 1400,
+        "seats": 4,
+        "booked": false
+    },
+    {
+        "id": 8,
+        "type": "red",
+        "price": 1400,
+        "seats": 3,
+        "booked": false
+    },
+    {
+        "id": 9,
+        "type": "red",
+        "price": 1400,
+        "seats": 3,
+        "booked": false
+    },
+    {
+        "id": 10,
+        "type": "black",
+        "price": 1250,
+        "seats": 4,
+        "booked": false
+    },
+    {
+        "id": 11,
+        "type": "black",
+        "price": 1250,
+        "seats": 7,
+        "booked": false
+    }
+]
