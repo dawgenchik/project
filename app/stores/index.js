@@ -2,7 +2,9 @@ export const useStore = defineStore("index", () => {
 
     const navActive = ref(false);
 
-    const modal = reactive({});
+    const modal = reactive({
+        getOffer:false,
+    });
 
     const getModal = computed(() => Object.values(modal).find((item) => item));
 

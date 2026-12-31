@@ -11,6 +11,11 @@
 <script setup>
   const url = useBaseUrl();
   const store = useStore();
+
+app.hook("page:loading:end", () => {
+  store.navActive = false;
+})
+
   useHead({
     htmlAttrs: {
       lang: () => "ru",
